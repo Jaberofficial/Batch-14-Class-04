@@ -1,0 +1,29 @@
+GitHub repository (folder)
+every project need 1 repository
+git clone from GitHub to pc
+command:
+1. git clone then repository link paste with mouse
+
+
+
+
+**direct move pc folder to vs code first of all go to pc in my create folder then open with git bash here then 
+command:
+1. clone . entre button click
+
+
+
+** for upload code from vs code to GitHub use git push
+command:
+1. git status
+use for check any new file create or delete
+
+
+2. git add .
+use for add all new file
+
+
+3.git commit -m"Any message"
+use for as a comment why we write this code 
+
+4.git push
